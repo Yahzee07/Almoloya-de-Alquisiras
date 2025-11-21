@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Almoloya de Alquisiras</title>
+
+    <!-- Tipografía -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<div id="msgPopup" class="msg-popup">
+  <p id="msgPopupText"></p>
+</div>
+
+<body>
+
+<!-- =============================== -->
+<!-- HEADER -->
+<!-- =============================== -->
+<header class="fade-down">
+    <h1>Almoloya de Alquisiras</h1>
+
+    <nav aria-label="Menú principal">
+        <ul>
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="gastronomia.html">Gastronomía</a></li>
+            <li><a href="lugares.html">Lugares Turísticos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- =============================== -->
+<!-- BANNER -->
+<!-- =============================== -->
+<section class="banner fade-in" aria-hidden="false">
+    <img src="img/banner.jpeg" alt="Paisaje de Almoloya de Alquisiras">
+
+    <div class="intro-text slide-up">
+        <p>
+            Bienvenido a <strong>Almoloya de Alquisiras</strong>, un municipio del sur del Estado de México,
+            reconocido por su riqueza natural, su gastronomía tradicional y sus paisajes de montaña.
+        </p>
+    </div>
+</section>
+
+<!-- =============================== -->
+<!-- DESTACADOS -->
+<!-- =============================== -->
+<section class="destacados">
+    <h2 class="fade-in">Descubre lo mejor del municipio</h2>
+
+    <div class="card-grid">
+
+        <article class="card fade-up" tabindex="0">
+            <img src="img/historia.jpg" alt="Imagen histórica">
+            <h3>Historia</h3>
+            <p>Conoce los orígenes y la herencia cultural del municipio.</p>
+        </article>
+
+        <article class="card fade-up" tabindex="0">
+            <img src="img/tamal.jpg" alt="Tamal nejo">
+            <h3>Gastronomía</h3>
+            <p>Explora sus sabores únicos: tamal, mole rojo, barbacoa y más.</p>
+        </article>
+
+        <article class="card fade-up" tabindex="0">
+            <img src="img/cascada.jpg" alt="Mirador Buenavista">
+            <h3>Lugares Turísticos</h3>
+            <p>Visita sus miradores, ríos y zonas naturales.</p>
+        </article>
+
+    </div>
+</section>
+
+<!-- =============================== -->
+<!-- CONTACTO -->
+<!-- =============================== -->
+<section id="contacto" class="contact-form fade-in" aria-labelledby="contacto-title">
+    <h2 id="contacto-title">Contacto</h2>
+
+    <img src="img/contacto.jpg" alt="Contacto Almoloya" class="section-img zoom">
+
+    <form id="formContacto">
+
+        <label for="nombre" class="sr-only">Nombre</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="correo" class="sr-only">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="Tu correo" required>
+
+        <label for="comentario" class="sr-only">Comentario</label>
+        <textarea id="comentario" name="comentario" placeholder="Escribe tu comentario" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="mensajeConfirmacion" aria-live="polite"></p>
+</section>
+
+<!-- =============================== -->
+<!-- FOOTER -->
+<!-- =============================== -->
+<footer class="fade-up">
+    <p>© 2025 Minisitio turístico de Almoloya de Alquisiras</p>
+</footer>
+
+<!-- Scripts -->
+<script src="script.js" defer></script>
+
+</body>
+</html>
