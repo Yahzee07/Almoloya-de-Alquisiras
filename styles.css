@@ -311,9 +311,14 @@ body.dark nav a { color: #f5f5f5; }
         z-index: 999;
     }
 
-    nav.open ul { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    nav.open ul { 
+        opacity: 1; 
+        transform: translateY(0); 
+        pointer-events: auto; 
+    }
     .hamburger { display: block; }
 }
+
 
 /* ----------------------------------
    ANIMACIONES
@@ -499,3 +504,4 @@ body.dark nav a { color: #f5f5f5; }
         padding: 15px 18px;
     }
 }
+
